@@ -197,9 +197,13 @@ td b{font-weight:600}
 
 /* founder */
 .founder{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+.founder .sec-head{align-content:start}
 .founder blockquote{margin:0;font-size:1.18rem;line-height:1.55;border-left:3px solid var(--accent);padding-left:18px}
 .cv{display:grid;gap:0;border-top:2px solid var(--ink)}
 .cv div{display:grid;grid-template-columns:9em 1fr;gap:14px;padding-block:11px;border-bottom:1px solid var(--line);font-size:.93rem}
+.cv-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cv-list b{font-weight:600}
+.cv-list .d{display:block;font-family:var(--f-mono);font-size:.76rem;color:var(--muted);margin-top:1px}
 .cv span:first-child{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:3px}
 
 /* sources + footer */
@@ -568,7 +572,12 @@ footer .wrap{display:grid;gap:10px}
       <blockquote>I have danced for twelve years and done gymnastics for ten, and I play basketball and volleyball. I want to become a doctor because I like helping people. FlexTrack is where those two parts of my life meet: an athlete's body gives warning signs, and medicine is about learning to read them early.</blockquote>
       <div class="cv">
         <div><span>Sport</span><span>Dance (12 years) and gymnastics (10 years), with international competitions; basketball (school junior varsity and MPAC); Elite Volleyball</span></div>
-        <div><span>Medicine</span><span>Four clinical internships, 2024 to 2026: two at a dental clinic, two at a veterinary clinic; pre-med club member for two years</span></div>
+        <div><span>Internships</span><span><ul class="cv-list">
+          <li><b>Dental intern</b>, Pearl Dental Clinic, Nasr City, Cairo. Assisted and observed dental surgeons, and recorded dental charts and medical histories.<span class="d">July 2024 and August 2026 · three weeks each</span></li>
+          <li><b>Dermatology intern</b>, Androderma Laser Clinics, Nasr City, Cairo. Took patient histories and observed laser and dermatology procedures, under supervision.<span class="d">August 2025 and July 2026 · three weeks each</span></li>
+          <li><b>Business intern</b>, Tankhaa (Qasemi Group of Companies), Dubai. Corporate strategy and business management; marketing strategy and business development.<span class="d">October and November 2026</span></li>
+        </ul></span></div>
+        <div><span>Pre-med</span><span>Pre-Med Club member, Dubai American Academy, since 2024</span></div>
         <div><span>Enterprise</span><span>Hult Future Leaders Challenge 2025, semi-finalist with team Visionarios Barça</span></div>
       </div>
     </div>
